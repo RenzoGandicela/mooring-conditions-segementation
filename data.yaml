@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 10
+names: ['ALGAE and SPLIT', 'ALGAED-rope', 'FloaterRings-OK', 'Sinker-OK', 'Sinker-Sink', 'Sinker-almostSink', 'Sinker-halfSink', 'SinkerCable-OK', 'rope-OK', 'rope-SPLIT']
+
+roboflow:
+  workspace: thiha-soe-hazkz
+  project: rope-segmentation-v2
+  version: 13
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/thiha-soe-hazkz/rope-segmentation-v2/dataset/13
